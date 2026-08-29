@@ -1,0 +1,17 @@
+{
+  "name": "2k n8n workflows",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "n8n",
+      "description": "Runs the n8n editor/server on port 5678. Import catalog workflows via `npm run import -- <path-to.json>` or the editor UI.",
+      "command": "N8N_DIAGNOSTICS_ENABLED=false N8N_VERSION_NOTIFICATIONS_ENABLED=false N8N_USER_FOLDER=/workspace/.n8n-data N8N_SECURE_COOKIE=false npm run n8n"
+    }
+  ],
+  "ports": [
+    {
+      "name": "n8n editor",
+      "port": 5678
+    }
+  ]
+}

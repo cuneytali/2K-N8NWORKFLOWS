@@ -40,3 +40,7 @@ coverage/
 # Logs
 logs/
 *.log
+
+# n8n local runtime data (SQLite DB, encryption key, etc.)
+.n8n-data/
+.n8n/
