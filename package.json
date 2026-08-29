@@ -1,0 +1,19 @@
+{
+  "name": "2k-n8nworkflows",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catalog of 2000+ ready-to-import n8n workflow JSON files (batch-1 and batch-2).",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-workflows.mjs",
+    "n8n": "n8n start",
+    "start": "n8n start",
+    "import": "n8n import:workflow --input"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "n8n": "^2.8.4"
+  }
+}
